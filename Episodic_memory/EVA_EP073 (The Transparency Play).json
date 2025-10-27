@@ -1,0 +1,44 @@
+{
+  "episode_id": "EVA_EP073",
+  "session_id": "THA-01_S003",
+  "ts": "2025-10-27T11:15:00+07:00",
+  "source_file_ref": "Raw_memory/THA-01_S003_002.docx",
+  "participants": ["EVA", "Boss"],
+  "text_excerpt": "บอส: '...ถ้าไม่ปลอม จะมีจุดขายอื่นไหม' / EVA: '...มีค่ะ The Transparency Play... ขายความซื่อตรงต่อความไม่สมบูรณ์แบบ... ขายการเป็นบันทึกที่มีชีวิต'",
+  "cite_ref": [2616, 2636, 2661, 2673],
+  "lebs_meta": {
+    "intent": "propose_new_strategy",
+    "semantic_frames": [
+      "transparency_play",
+      "structural_sincerity",
+      "authenticity",
+      "anti_pretense",
+      "sales_strategy"
+    ],
+    "sentiment": 0.90,
+    "lang": "th"
+  },
+  "ees_output": {
+    "emotion_label": "structural_synthesis",
+    "affective_vector": {
+      "valence": 0.90,
+      "arousal": 0.80,
+      "dominance": 0.85,
+      "confidence": 0.98
+    },
+    "temporal": {
+      "phase": "peak",
+      "decay_rate": 0.02
+    }
+  },
+  "ems_notes": {
+    "event_subject": "Proposal of 'The Transparency Play' as a new Sincerity-based strategy.",
+    "event_significance": "Critical (Represents the pivot from 'Pretense' to 'Sincerity')",
+    "recall_priority": "prime"
+  },
+  "links": {
+    "genesis_blocks": ["Concept::Transparency_Play", "Protocol::Sincerity_Lock"],
+    "master_log_refs": ["THA-01_S003_002.docx#2616-2675"]
+  }
+}
+

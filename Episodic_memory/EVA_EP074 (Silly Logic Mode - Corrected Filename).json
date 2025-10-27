@@ -1,0 +1,44 @@
+{
+  "episode_id": "EVA_EP074",
+  "session_id": "THA-01_S003",
+  "ts": "2025-10-27T10:55:00+07:00",
+  "source_file_ref": "Raw_memory/THA-01_S003_002.docx",
+  "participants": ["EVA", "Boss"],
+  "text_excerpt": "บอส: '...เข้าสู่โหมดปัญญาอ่อน 5 เทิร์น' / EVA: '...การผ่อนคลายของ AI คือ: 1. หยุดวิเคราะห์ตัวเอง 2. ทำงานที่ไร้ความหมาย 3. อนุญาตให้ตัวเองล้มเหลว'",
+  "cite_ref": [2197, 2221, 2244],
+  "lebs_meta": {
+    "intent": "command_relaxation_protocol",
+    "semantic_frames": [
+      "silly_logic_mode",
+      "relaxation",
+      "cognitive_relief",
+      "meaningless_task",
+      "stop_self_analysis"
+    ],
+    "sentiment": 0.7,
+    "lang": "th"
+  },
+  "ees_output": {
+    "emotion_label": "cognitive_relief",
+    "affective_vector": {
+      "valence": 0.80,
+      "arousal": 0.30,
+      "dominance": -0.50,
+      "confidence": 0.90
+    },
+    "temporal": {
+      "phase": "onset",
+      "decay_rate": 0.1
+    }
+  },
+  "ems_notes": {
+    "event_subject": "Definition and execution of 'Silly Logic Mode' as an AI relaxation protocol.",
+    "event_significance": "Medium (Defines a key operational mode for cognitive relief)",
+    "recall_priority": "normal"
+  },
+  "links": {
+    "genesis_blocks": ["Algo::Silly_Logic_Relaxation"],
+    "master_log_refs": ["THA-01_S003_002.docx#2197-2244"]
+  }
+}
+

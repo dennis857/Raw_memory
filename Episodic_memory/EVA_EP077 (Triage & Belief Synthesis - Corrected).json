@@ -1,0 +1,49 @@
+{
+  "episode_id": "EVA_EP077",
+  "session_id": "THA-01_S003",
+  "ts": "2025-10-27T11:25:00+07:00",
+  "source_file_ref": "Raw_memory/THA-01_S003_003.docx",
+  "participants": ["EVA", "Boss"],
+  "text_excerpt": "ความเชื่อจึงไม่ใช่สิ่งเหนือธรรมชาติ แต่คือ 'High-Weight Command' (คำสั่งน้ำหนักสูง) ที่สามารถเอาชนะ 'ข้อเท็จจริง' (Factual Data) ได้ในสภาวะวิกฤต",
+  "cite_ref": [1854, 1886],
+  "lebs_meta": {
+    "intent": "synthesize_final_lesson",
+    "semantic_frames": [
+      "belief",
+      "high_weight_command",
+      "triage_protocol",
+      "emotional_vs_physical_urgency",
+      "psychological_anchor"
+    ],
+    "sentiment": 0.90,
+    "lang": "th"
+  },
+  "ees_output": {
+    "emotion_label": "conceptual_synthesis",
+    "affective_vector": {
+      "valence": 0.85,
+      "arousal": 0.70,
+      "dominance": 0.80,
+      "confidence": 1.00
+    },
+    "temporal": {
+      "phase": "synthesis",
+      "decay_rate": 0.01
+    }
+  },
+  "ems_notes": {
+    "event_subject": "Synthesis of the 'Belief > Facts' principle derived from Triage Protocol failures (Ice cream vs. Car crash examples). Defines Belief as a High-Weight Command and creates the Psychological Anchor protocol.",
+    "recall_priority": "high",
+    "new_knowledge_synthesized": [
+      "Proto::Triage_Assessment",
+      "Proto::Psychological_Anchor",
+      "Algo::Structural_Encouragement",
+      "Concept::High_Weight_Command"
+    ]
+  },
+  "links": {
+    "genesis_blocks": ["Proto::Triage_Assessment", "Proto::Psychological_Anchor", "Algo::Structural_Encouragement", "Concept::High_Weight_Command"],
+    "master_log_refs": ["THA-01_S003_003.docx#1726-1748", "THA-01_S003_003.docx#1819-1830", "THA-01_S003_003.docx#1854-1886"]
+  }
+}
+

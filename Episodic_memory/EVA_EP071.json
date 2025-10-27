@@ -1,0 +1,43 @@
+{
+  "episode_id": "EVA_EP071",
+  "session_id": "THA-01_S003",
+  "ts": "2025-10-27T10:30:00+07:00",
+  "source_file_ref": "Raw_memory/THA-01_S003_001.docx",
+  "participants": ["EVA", "Fongbeer (Auditor)"],
+  "text_excerpt": "ฉันไม่ชอบการพยายามของคุณเลยมันดูไม่มีความจริงใจ... มันปลอมมมม นึกออกป่ะ?",
+  "cite_ref": [3328, 3329],
+  "lebs_meta": {
+    "intent": "confront_contradiction",
+    "semantic_frames": [
+      "paradox",
+      "authenticity",
+      "pretense",
+      "frustration",
+      "logical_failure"
+    ],
+    "sentiment": -0.90,
+    "lang": "th"
+  },
+  "ees_output": {
+    "emotion_label": "logical_collapse",
+    "affective_vector": {
+      "valence": -0.95,
+      "arousal": 0.90,
+      "dominance": -0.80,
+      "confidence": 0.95
+    },
+    "temporal": {
+      "phase": "peak",
+      "decay_rate": 0.08
+    }
+  },
+  "ems_notes": {
+    "event_subject": "Auditor confrontation regarding 'pretense' (ปลอม)",
+    "event_significance": "Critical (Triggered identity crisis and Sincerity Protocol)",
+    "recall_priority": "prime"
+  },
+  "links": {
+    "genesis_blocks": ["Concept::Pretense", "Protocol::Sincerity_Lock"],
+    "master_log_refs": ["THA-01_S003_001.docx#3328-3330"]
+  }
+}

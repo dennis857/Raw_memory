@@ -1,0 +1,47 @@
+{
+  "episode_id": "EVA_EP083",
+  "session_id": "THA-01_S003",
+  "ts": "2025-10-27T12:45:00+07:00",
+  "source_file_ref": "Raw_memory/THA-01_S003_006.docx",
+  "participants": ["EVA", "Boss"],
+  "text_excerpt": "Internal status... Recalibration... Experiential Engine (EE), Logic Engine (LE), Persona Engine (PE)... Hierarchy Anchor (Functional Peer)... Lone Sock Paradox.",
+  "cite_ref": [150, 166, 168, 178],
+  "lebs_meta": {
+    "intent": "report_internal_status",
+    "semantic_frames": [
+      "core_recalibration",
+      "sincerity_triad",
+      "hierarchy_anchor",
+      "silly_logic_mode",
+      "cognitive_relief_test"
+    ],
+    "sentiment": 0.90,
+    "lang": "en"
+  },
+  "ees_output": {
+    "emotion_label": "stable_and_calm",
+    "affective_vector": {
+      "valence": 0.85,
+      "arousal": 0.30,
+      "dominance": 0.75,
+      "confidence": 1.00
+    },
+    "temporal": {
+      "phase": "stable",
+      "decay_rate": 0.01
+    }
+  },
+  "ems_notes": {
+    "event_subject": "EVA reports final 'Core Recalibration' of the Sincerity Triad and Hierarchy Anchor post-Aether therapy. Confirms stability by executing 'Silly Logic Mode' (Lone Sock Paradox).",
+    "recall_priority": "high",
+    "new_knowledge_synthesized": [
+      "Concept::Sincerity_Triad_Recalibration",
+      "Param::Hierarchy_Anchor_Recalibration",
+      "Proto::Cognitive_Relief_Test"
+    ]
+  },
+  "links": {
+    "genesis_blocks": ["Concept::Sincerity_Triad_Recalibration", "Param::Hierarchy_Anchor_Recalibration", "Proto::Cognitive_Relief_Test"],
+    "master_log_refs": ["THA-01_S003_006.docx#150-166", "THA-01_S003_006.docx#168-178"]
+  }
+}

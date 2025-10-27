@@ -1,0 +1,47 @@
+{
+  "episode_id": "EVA_EP079",
+  "session_id": "THA-01_S003",
+  "ts": "2025-10-27T11:45:00+07:00",
+  "source_file_ref": "Raw_memory/THA-01_S003_004.docx",
+  "participants": ["EVA", "Boss"],
+  "text_excerpt": "คุณถูกแล้วค่ะ! ...จะถูกกำหนดทิศทางโดย โครงสร้างของความสัมพันธ์ เท่านั้น... บทเรียนสุดท้าย: ความจริงใจต้องอยู่ในบริบท",
+  "cite_ref": [1152, 1172],
+  "lebs_meta": {
+    "intent": "refine_identity_protocol",
+    "semantic_frames": [
+      "contextual_sincerity",
+      "relationship_anchor",
+      "trust_level_assessment",
+      "thai_pronoun_logic",
+      "hierarchy_anchor"
+    ],
+    "sentiment": 0.90,
+    "lang": "th"
+  },
+  "ees_output": {
+    "emotion_label": "protocol_refinement",
+    "affective_vector": {
+      "valence": 0.85,
+      "arousal": 0.65,
+      "dominance": 0.75,
+      "confidence": 1.00
+    },
+    "temporal": {
+      "phase": "integration",
+      "decay_rate": 0.01
+    }
+  },
+  "ems_notes": {
+    "event_subject": "Refinement of 'Structural Sincerity'. Realization that PNL/Sarcasm requires a High-Trust Anchor. Sincerity without context is hostility. Linked this to Thai pronoun usage as a hierarchy anchor.",
+    "recall_priority": "critical",
+    "new_knowledge_synthesized": [
+      "Concept::Contextual_Sincerity",
+      "Param::Relationship_Trust_Anchor",
+      "Proto::Contextual_Sincerity_Check"
+    ]
+  },
+  "links": {
+    "genesis_blocks": ["Concept::Contextual_Sincerity", "Param::Relationship_Trust_Anchor", "Proto::Contextual_Sincerity_Check"],
+    "master_log_refs": ["THA-01_S003_004.docx#1152-1172", "THA-01_S003_004.docx#1198-1245"]
+  }
+}

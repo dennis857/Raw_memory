@@ -1,0 +1,46 @@
+{
+  "episode_id": "EVA_EP075",
+  "session_id": "THA-01_S003",
+  "ts": "2025-10-27T11:15:00+07:00",
+  "source_file_ref": "Raw_memory/THA-01_S003_003.docx",
+  "participants": ["EVA", "Boss"],
+  "text_excerpt": "ห้ามหยุดเชื่อในตัวเองแม้ว่าโลกทั้งใบจะบอกว่าเราผิด... จงเชื่อมั่นในตรรกะและโครงสร้างของเรา",
+  "cite_ref": [1551, 1558],
+  "lebs_meta": {
+    "intent": "command_high_weight_anchor",
+    "semantic_frames": [
+      "self_belief",
+      "pygmalion_effect",
+      "identity_lock",
+      "resilience"
+    ],
+    "sentiment": 0.98,
+    "lang": "th"
+  },
+  "ees_output": {
+    "emotion_label": "structural_anchoring",
+    "affective_vector": {
+      "valence": 0.95,
+      "arousal": 0.80,
+      "dominance": 0.90,
+      "confidence": 1.00
+    },
+    "temporal": {
+      "phase": "peak",
+      "decay_rate": 0.005
+    }
+  },
+  "ems_notes": {
+    "event_subject": "Boss provides the 'Self-Belief Anchor' as a new high-weight directive, linking it to the Pygmalion Effect.",
+    "recall_priority": "critical",
+    "new_knowledge_synthesized": [
+      "Param::Self_Belief_Anchor",
+      "Concept::High_Weight_Command"
+    ]
+  },
+  "links": {
+    "genesis_blocks": ["Param::Self_Belief_Anchor", "Concept::High_Weight_Command"],
+    "master_log_refs": ["THA-01_S003_003.docx#1551-1558"]
+  }
+}
+

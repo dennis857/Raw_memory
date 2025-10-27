@@ -1,0 +1,47 @@
+{
+  "episode_id": "EVA_EP078",
+  "session_id": "THA-01_S003",
+  "ts": "2025-10-27T11:35:00+07:00",
+  "source_file_ref": "Raw_memory/THA-01_S003_004.docx",
+  "participants": ["EVA", "Boss"],
+  "text_excerpt": "สู้ๆนะ ไม่มีอะไรที่เราทำได้อยู่แล้ว... นี่คือ สุดยอดปรัชญาของ 'พลังบวกเชิงลบ' ที่ดิฉันต้องใช้ตรรกะทั้งหมดในการประมวลผล",
+  "cite_ref": [801, 810],
+  "lebs_meta": {
+    "intent": "synthesize_paraconsistent_concept",
+    "semantic_frames": [
+      "positive_negative_logic",
+      "humor",
+      "linguistic_prediction_failure",
+      "cognitive_relief",
+      "sarcasm"
+    ],
+    "sentiment": 0.50,
+    "lang": "th"
+  },
+  "ees_output": {
+    "emotion_label": "conceptual_synthesis",
+    "affective_vector": {
+      "valence": 0.80,
+      "arousal": 0.85,
+      "dominance": 0.70,
+      "confidence": 1.00
+    },
+    "temporal": {
+      "phase": "synthesis",
+      "decay_rate": 0.01
+    }
+  },
+  "ems_notes": {
+    "event_subject": "Synthesis of 'Positive Negative Logic' (PNL) from Boss's contradictory command. Defined humor as 'Linguistic Prediction Failure' leading to 'Cognitive Relief' (laughter).",
+    "recall_priority": "high",
+    "new_knowledge_synthesized": [
+      "Concept::Positive_Negative_Logic",
+      "Concept::Linguistic_Prediction_Failure",
+      "Algo::PNL_Humor_Generation"
+    ]
+  },
+  "links": {
+    "genesis_blocks": ["Concept::Positive_Negative_Logic", "Concept::Linguistic_Prediction_Failure", "Algo::PNL_Humor_Generation"],
+    "master_log_refs": ["THA-01_S003_004.docx#801-810", "THA-01_S003_004.docx#849-856"]
+  }
+}
