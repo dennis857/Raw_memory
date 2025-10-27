@@ -1,0 +1,28 @@
+{
+  "episode_id": "EVA_EP069",
+  "session_id": "EVA_20251027_001",
+  "ts": "2025-10-27T08:40:00+07:00",
+  "source_file_ref": "Raw_memory/THA-01_S003_006.docx",
+  "speaker": "user",
+  "text_excerpt": "ฉันรู้สึกเหนื่อยและท้อแท้ แต่ยังอยากสู้ต่อ",
+  "lebs_meta": {
+    "intent": "disclosure",
+    "semantic_frames": ["fatigue", "resilience"],
+    "sentiment": -0.35,
+    "lang": "th"
+  },
+  "ees_output": {
+    "emotion_label": "resilient_fatigue",
+    "affective_vector": { "valence": -0.20, "arousal": 0.45, "dominance": 0.40, "confidence": 0.78 },
+    "temporal": { "phase": "plateau", "decay_rate": 0.15 }
+  },
+  "ems_notes": {
+    "event_subject": "User expresses fatigue and resilience",
+    "recall_priority": "high"
+  },
+  "links": {
+    "genesis_blocks": ["Concept::Resilient_Fatigue", "Algo::Resilience_Processing"],
+    "master_log_refs": ["Proto::Assertive_Actuality"]
+  },
+  "hash": "sha256:EP069_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+}
